@@ -1,0 +1,19 @@
+body {
+    background: #e6e6e6;
+}
+
+.text-teal {
+    color: #2aa6a4;
+}
+
+.nav-link {
+    cursor: pointer;
+}
+
+.nav-link.active {
+    border-bottom: 3px solid #2aa6a4;
+}
+
+.page {
+    min-height: 300px;
+}
